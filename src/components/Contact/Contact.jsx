@@ -6,11 +6,11 @@ import "./ContactMobile.css";
 export default function Contact({//add contact id for header link
 
   links = {
-    publisher: "catastrophestudiosac@gmail.com",
-    suggestions: "catastrophestudiosac@gmail.com",
-    bugs: "catastrophestudiosac@gmail.com",
-    join: "/careers",
-  },
+    publisher: "mailto:catastrophestudiosac@gmail.com",
+    suggestions: "mailto:catastrophestudiosac@gmail.com",
+    bugs: "mailto:catastrophestudiosac@gmail.com",
+    join: "mailto:catastrophestudiosac@gmail.com",
+},
 }) {
   const items = [
     {
